@@ -4,9 +4,9 @@
 [![rank](https://make.fun/badge/u-namduong-dev1809-the-cold-email-subject-line-formula-0cb3ce68/dagedao/minus-the-friction-subject/rank.svg)](https://make.fun/bounty/u-namduong-dev1809-the-cold-email-subject-line-formula-0cb3ce68/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-namduong-dev1809-the-cold-email-subject-line-formula-0cb3ce68)
 [![reward](https://make.fun/badge/u-namduong-dev1809-the-cold-email-subject-line-formula-0cb3ce68/dagedao/minus-the-friction-subject/reward.svg)](https://make.fun/bounty/u-namduong-dev1809-the-cold-email-subject-line-formula-0cb3ce68?utm_source=github&utm_medium=readme&utm_campaign=u-namduong-dev1809-the-cold-email-subject-line-formula-0cb3ce68)
 
-One reusable fill-in cold-email subject-line formula plus a filled example, under 40 words: name the specific result they got, minus the specific friction they feel.
+A reusable cold-email subject-line formula with a filled example, under 40 words in total: name the specific result they already got, then subtract the specific friction they feel.
 
-![entry](screenshots/entry.png)
+![The formula, framed](screenshots/entry.png)
 
 ## Run it
 
@@ -14,7 +14,7 @@ One reusable fill-in cold-email subject-line formula plus a filled example, unde
 node main.ts
 ```
 
-Writes the one line to `/output/entry.txt` and exits.
+The program writes the formula and example to `/output/entry.txt`, prints them, and exits.
 
 ---
 
